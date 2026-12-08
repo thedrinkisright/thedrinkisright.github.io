@@ -3,3 +3,7 @@ Allow: /
 Disallow: /thank-you/
 Disallow: /categories/
 Disallow: /tags/
+Disallow: /alcohol-list
+Disallow: /js/alcohol-list.js
+Disallow: /images/cocktails/
+Disallow: /images/logo-pdf-hires.png
